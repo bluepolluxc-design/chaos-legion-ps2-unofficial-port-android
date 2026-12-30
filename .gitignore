@@ -1,0 +1,12 @@
+build/
+*.apk
+*.keystore
+*.jks
+*.p12
+password.txt
+
+# Game files never belong here
+*.iso
+*.IDX
+*.DAT
+*.PAC
